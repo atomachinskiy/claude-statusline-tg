@@ -1,0 +1,14 @@
+# Local config — should never be committed (contains TG token).
+.env
+*.env
+
+# But .env.example IS in the repo as a template.
+!.env.example
+
+# Locally fetched upstream — never bundled.
+statusline.js
+
+# OS / editor
+.DS_Store
+__pycache__/
+*.pyc
